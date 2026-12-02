@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibeVerse — Your Mood, Your Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">✦ VibeVerse</a>
+    <span class="tagline">YOUR MOOD, YOUR UNIVERSE</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">A LITTLE SOMETHING FOR YOUR FEELING</p>
+      <h1>What's your <span>vibe</span> today?</h1>
+      <p class="intro">Choose your language and mood. Discover Indian movies and music that match it.</p>
+      <div class="language-picker">
+        <label for="language">Your preferred language</label>
+        <select id="language">
+          <option value="te" selected>Telugu</option>
+          <option value="hi">Hindi</option>
+          <option value="ta">Tamil</option>
+          <option value="ml">Malayalam</option>
+          <option value="kn">Kannada</option>
+          <option value="bn">Bengali</option>
+          <option value="mr">Marathi</option>
+          <option value="pa">Punjabi</option>
+        </select>
+        <span class="india-label">🇮🇳 India mode</span>
+      </div>
+      <div class="moods" id="moods">
+        <button class="mood active" data-mood="Happy">😊 Happy</button>
+        <button class="mood" data-mood="Sad">🌧️ Sad</button>
+        <button class="mood" data-mood="Bored">😴 Bored</button>
+        <button class="mood" data-mood="Angry">🔥 Angry</button>
+        <button class="mood" data-mood="Romantic">💗 Romantic</button>
+        <button class="mood" data-mood="Energetic">⚡ Energetic</button>
+      </div>
+      <button id="discover" class="primary">Discover my vibe <span>→</span></button>
+      <p id="status" class="status" aria-live="polite">Choose a mood and discover something new.</p>
+    </section>
+
+    <section class="results">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR MOOD, YOUR PICKS</p><h2>Movies for you</h2></div>
+        <span class="live">● LIVE INDIAN MOVIE DATA</span>
+      </div>
+      <div id="movies" class="grid"><div class="empty">Your movie recommendations will appear here.</div></div>
+    </section>
+
+    <section class="results">
+      <div class="section-heading">
+        <div><p class="eyebrow">PRESS PLAY</p><h2>Music for the moment</h2></div>
+        <span class="live">● INDIAN MUSIC SEARCH</span>
+      </div>
+      <div id="music" class="music-grid"><div class="empty">Your music recommendations will appear here.</div></div>
+    </section>
+  </main>
+  <footer>
+    <p>VibeVerse is an independent educational project.</p>
+    <p class="tmdb-note">This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
